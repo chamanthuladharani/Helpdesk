@@ -1,0 +1,63 @@
+/* ===== BODY ===== */
+body {
+  background-color: #f2f6ff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  min-height: 100vh;         /* full screen height */
+}
+
+/* ===== FORM CONTAINER ===== */
+.submit-ticket-container {
+  background-color: #ffffff;   /* white card */
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;          /* center heading & button */
+}
+
+/* Heading */
+.submit-ticket-container h2 {
+  color: #2c3e50;             /* dark blue */
+  margin-bottom: 20px;
+}
+
+/* Inputs, textarea, select */
+.submit-ticket-container input,
+.submit-ticket-container textarea,
+.submit-ticket-container select {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Button */
+.submit-ticket-container button {
+  width: 95%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #3498db;   /* blue button */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.submit-ticket-container button:hover {
+  background-color: #2980b9;   /* darker blue on hover */
+}
+
+/* Note text */
+.note {
+  margin-top: 12px;
+  color: #7f8c8d;               /* gray text */
+  font-size: 12px;
+}
